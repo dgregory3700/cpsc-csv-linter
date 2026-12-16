@@ -1,0 +1,50 @@
+{
+  "name": "cpsc-csv-linter",
+  "version": "1.0.0",
+  "description": "Deterministic CPSC Product Registry CSV Upload V3 validator, comma sanitizer, Excel date repairer, HTS eFiling flag lookup, and 16 CFR 1110 broker packet exporter.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DuelTech <duel@dueltech.io>",
+  "homepage": "https://certifyace.dueltech.io",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dgregory3700/cpsc-csv-linter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dgregory3700/cpsc-csv-linter/issues"
+  },
+  "bin": {
+    "cpsc-csv-linter": "./bin/cpsc-csv-linter.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./tables": "./src/cpscTables.mjs",
+    "./linter": "./src/linter.mjs",
+    "./exporters": "./src/exporters.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/benchmark15.test.mjs"
+  },
+  "keywords": [
+    "cpsc",
+    "16-cfr-1110",
+    "cpsc-efiling",
+    "product-registry",
+    "csv-upload-v3",
+    "customs-broker",
+    "ace-pga",
+    "gcc",
+    "cpc",
+    "ftz",
+    "entry-type-13"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
